@@ -1,6 +1,6 @@
 # Do introduced species escape their parasites?
 
-[Open the interactive visualization on GitHub Pages](https://cali055.github.io/enemy-release/)
+[Open the interactive visualization on GitHub Pages](https://cali055.github.io/TIB/).
 
 Three freshwater studies ask what it means for an introduced species to escape its parasites. Compare fish living in the same habitat, follow amphipods across regions, and see how parasite loads in round gobies changed over 15 years.
 
