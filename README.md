@@ -23,3 +23,11 @@ Use **Goby comparison** to switch between the Lake St. Clair surveys and three S
 ## Run locally
 
 Download the repository, extract the archive, and open `index.html` in a browser. The visualization runs entirely in the browser.
+
+## References
+
+1. Roche, D. G., Leung, B., Mendoza Franco, E. F., & Torchin, M. E. (2010). Higher parasite richness, abundance and impact in native versus introduced cichlid fishes. *International Journal for Parasitology, 40*(13), 1525–1530. https://doi.org/10.1016/j.ijpara.2010.05.007 [pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/20600073/?utm_source=chatgpt.com)
+
+2. Slothouber Galbreath, J. G. M., Smith, J. E., Becnel, J. J., Butlin, R. K., & Dunn, A. M. (2010). Reduction in post-invasion genetic diversity in *Crangonyx pseudogracilis* (Amphipoda: Crustacea): A genetic bottleneck or the work of hitchhiking vertically transmitted microparasites? *Biological Invasions, 12*(1), 191–209. https://doi.org/10.1007/s10530-009-9442-3 [Parasites in Ecological Communities](https://www.cambridge.org/core/books/abs/parasites-in-ecological-communities/references/35F5EA4035F5E931626CD564B7B000EE?utm_source=chatgpt.com)
+
+3. Gendron, A. D., Marcogliese, D. J., & Thomas, M. (2012). Invasive species are less parasitized than native competitors, but for how long? The case of the round goby in the Great Lakes-St. Lawrence Basin. *Biological Invasions, 14*(2), 367–384. https://doi.org/10.1007/s10530-011-0083-y [campus.lakeforest.edu](https://campus.lakeforest.edu/menke/PDFs/Bio131/Gendron_etal_2012_Goby.pdf?utm_source=chatgpt.com#page=1)
